@@ -1,0 +1,1 @@
+Drop your logo.png file here. The app uses <img src="/logo.png" /> in the header.
